@@ -2,6 +2,8 @@
 
 ![Painting a map by hand in Cartoon Terrain Studio: rock at three heights, pools, a waterfall into a canyon, a ravine](docs/images/paint.gif)
 
+[![Join Discord](https://github.com/user-attachments/assets/56ec7fcd-9c82-4450-8326-9419003b9a6a)](https://discord.gg/KmbhM2mJdH)
+
 Paint, generate and explore hand-inked 2.5D cartoon terrain — terraces, cliffs, rivers, waterfalls, chasms, bridges
 and forests — rendered live in a comic look (one light ramp, hatching, ink outlines, soft shadows).
 
